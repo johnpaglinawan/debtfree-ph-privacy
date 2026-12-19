@@ -157,6 +157,81 @@ a:hover {
   color: var(--primary);
 }
 
+/* Official-style Google Play Badge Button */
+.gp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 18px 9px 14px;
+  background: #000000;
+  color: #FFFFFF !important;
+  border: 1.5px solid #A6A6A6;
+  border-radius: 10px;
+  text-decoration: none !important;
+  line-height: 1.1;
+  transition: transform 0.14s ease, box-shadow 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+}
+
+.gp-badge:hover {
+  transform: translateY(-1.5px);
+  background: #141414;
+  border-color: #D1D5DB;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.24);
+  text-decoration: none !important;
+}
+
+.gp-badge-icon {
+  width: 26px;
+  height: 28px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.gp-badge-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.gp-badge-eyebrow {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #F3F4F6;
+  line-height: 1.1;
+}
+
+.gp-badge-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #FFFFFF;
+  line-height: 1.15;
+}
+
+.gp-badge-sm {
+  gap: 8px;
+  padding: 6px 13px 6px 10px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.14);
+}
+
+.gp-badge-sm .gp-badge-icon {
+  width: 20px;
+  height: 22px;
+}
+
+.gp-badge-sm .gp-badge-eyebrow {
+  font-size: 0.52rem;
+}
+
+.gp-badge-sm .gp-badge-title {
+  font-size: 0.94rem;
+}
+
 .btn-sm {
   padding: 9px 16px;
   font-size: 0.88rem;
